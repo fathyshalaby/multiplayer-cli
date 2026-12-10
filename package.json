@@ -49,7 +49,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.120.0",
